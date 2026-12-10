@@ -4,6 +4,8 @@ Reproduction code, data, and figures for *"Surrogate-Gated Generation and Founda
 Embeddings for Bayesian Materials Design"* — three subsystems:
 probabilistic **surrogates on pretrained atomistic embeddings** (GP / MTGP / DGP × MACE/ORB/UMA/SOAP), a **closed-loop generative discovery loop** (MatterGen / CrystalFlow / ADiT, GP-routed gate that ranks candidates by Expected Improvement with a similarity penalty), and an **ORB-PU synthesizability** classifier.
 
+**Article:** S. M. A. A. Alvi, J. Janssen, D. Perez, D. Allaire and R. Arróyave, *Digital Discovery*, 2026, DOI [10.1039/d6dd00590j](https://doi.org/10.1039/d6dd00590j). The article cites release v1.2.0, DOI [10.5281/zenodo.25045797](https://doi.org/10.5281/zenodo.25045797).
+
 **Archives:** code (this repo, every archived release, resolving to the latest one): DOI [10.5281/zenodo.21829873](https://doi.org/10.5281/zenodo.21829873) · model checkpoints (HuggingFace): DOI [10.57967/hf/9893](https://doi.org/10.57967/hf/9893)
 
 ## Layout

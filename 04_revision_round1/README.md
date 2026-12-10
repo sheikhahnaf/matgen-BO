@@ -18,6 +18,7 @@ The state of the repository before this folder was added is tagged
 | `analysis/` | Scripts that turn the tables into the numbers and figures of the revision |
 | `environments/` | `pip freeze` of the three Python environments used for these runs |
 | `figures/` | Figures written by the analysis scripts |
+| `paper_figures/` | Table-of-contents graphic, 900-dpi versions of six main-text figures and the source scene of the pipeline diagram (see its README) |
 
 ## Closed-loop arms (`closed_loop/`)
 
