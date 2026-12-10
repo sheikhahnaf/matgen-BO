@@ -2,15 +2,16 @@
 
 Reproduction code, data, and figures for *"Surrogate-Gated Generation and Foundation-Model
 Embeddings for Bayesian Materials Design"* — three subsystems:
-probabilistic **surrogates on pretrained atomistic embeddings** (GP / MTGP / DGP × MACE/ORB/UMA/SOAP), a **closed-loop generative discovery loop** (MatterGen / CrystalFlow / ADiT, GP-routed Expected-Improvement + DPP gate), and an **ORB-PU synthesizability** classifier.
+probabilistic **surrogates on pretrained atomistic embeddings** (GP / MTGP / DGP × MACE/ORB/UMA/SOAP), a **closed-loop generative discovery loop** (MatterGen / CrystalFlow / ADiT, GP-routed gate that ranks candidates by Expected Improvement with a similarity penalty), and an **ORB-PU synthesizability** classifier.
 
-**Archives:** code (this repo, versioned): DOI [10.5281/zenodo.21830237](https://doi.org/10.5281/zenodo.21830237) · model checkpoints (HuggingFace): DOI [10.57967/hf/9893](https://doi.org/10.57967/hf/9893)
+**Archives:** code (this repo, every archived release, resolving to the latest one): DOI [10.5281/zenodo.21829873](https://doi.org/10.5281/zenodo.21829873) · model checkpoints (HuggingFace): DOI [10.57967/hf/9893](https://doi.org/10.57967/hf/9893)
 
 ## Layout
 ```
 01_static_benchmark/   surrogate benchmark — elastic, dielectric, phonon-thermodynamics (DFPT + Pheasy)
 02_closed_loop_bo/     discovery loop + oracles (heat capacity, bulk modulus)
 03_synthesizability/   ORB-PU classifier (checkpoints on HuggingFace — see docs/EXTERNAL.md)
+04_revision_round1/    controls on all three backbones, GP calibration, oracle-failure analysis, composition baselines (see its README)
 shared/                common.py, plot_style.py, data_loaders.py
 docs/                  EXTERNAL.md (Zenodo/HF), PROVENANCE.md, fetch_external.sh
 archive/               verbatim copies of every source tree (completeness; not needed to reproduce)
